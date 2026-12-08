@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido</title>
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>Catálogo de produtos</h1>
+        <form action="pedidos.php" method="POST">
+            <div class="full-box">
+                <input type="hidden" name="product_id" value="1">
+                <h2>Pão Francês</h2>
+                <h3>R$ 0,60</h3>
+                <div class="qtd">
+                    <button type="submit" name="action" value="subtract">-</button>
+                    <span>0</span>
+                    <button type="submit" name="action" value="add">+</button>
+                </div>
+            </div>
+            <div class="footer">
+                <h2>Valor Total: R$</h2>
+                <span class="valor-total">0,00</span>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
